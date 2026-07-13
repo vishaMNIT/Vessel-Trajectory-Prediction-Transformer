@@ -1,0 +1,62 @@
+{
+    "IN_STEPS": 30,
+    "OUT_STEPS": 20,
+    "IN_FEATURES": ["LON", "LAT", "Vx", "Vy", "traj"],
+    "OUT_FEATURES": ["LON", "LAT", "ignore1", "ignore2", "traj"],
+    "new_trajectory_reset_interval": 30,
+    "sample_traj_idx": -1,
+    
+    "timestamps": [0.5, 0.33, 0.75],
+
+    "raw_csv_folder_path": "./raw_csv_files/",
+    "raw_trajectories_file_path_N_end_port_N_trajname_N_sample_traj_index_N_save_preprocessed_filepaths": [
+        ["Tanger.csv", "Tanger", "Algeciras to Tanger", -1, ""],
+        ["Ceuta.csv", "Ceuta", "Algeciras to Ceuta", -1, ""],
+        ["Tanger.csv", "Algeciras", "Tanger to Algeciras", -1, ""],
+        ["Ceuta.csv", "Algeciras", "Ceuta to Algeciras", -1, ""]
+    ],
+    "filtered_csv_folder_path": "./filtered_csv/",
+    "NUM_CLASSES": 4,
+    
+
+    "find_sampling_polygon_margin": 2,
+    "find_sampling_remove_outliers_dtw_threshold": 5,
+    "find_sampling_alpha": 0.1,
+    "find_sampling_concave_buffer_value": 0.01,
+    "find_sampling_trajectories_to_use_count": 300,
+
+    "find_sampling_trajectories_length_delta": 50,
+    "find_sampling_trajectories_lower_limit_of_length": 50,
+    "find_sampling_trajectories_upper_limit_of_length": 300,
+    "find_sampling_trajectories_sudden_course_window": 5,
+    "find_sampling_trajectories_medium_course_window": 2,
+
+    "find_sampling_trajectories_sudden_course_delta_angle": 125,
+    "find_sampling_trajectories_medium_course_delta_angle": 75,
+    "find_sampling_trajectories_sudden_course_limit": 0,
+    "find_sampling_trajectories_medium_course_limit": 8,
+
+    "find_sampling_trajectories_sudden_jump_max_distance": 5,
+    "find_sampling_trajectories_medium_jump_max_distance": 3,
+    "find_sampling_trajectories_sudden_jump_limit": 0,
+    "find_sampling_trajectories_medium_jump_limit": 10,
+
+    "filtering_trajectories_lower_limit_of_length": 30,
+    "filtering_trajectories_length_lower_delta": 150,
+    "filtering_trajectories_length_upper_delta": 300,
+
+    "filtering_trajectories_sudden_course_window": 4,
+    "filtering_trajectories_medium_course_window": 2,
+    "filtering_trajectories_sudden_course_delta_angle": 90,
+    "filtering_trajectories_medium_course_delta_angle": 60,
+    "filtering_trajectories_sudden_course_limit": 0,
+    "filtering_trajectories_medium_course_limit": 8,
+
+    "filtering_trajectories_sudden_jump_max_distance": 8,
+    "filtering_trajectories_medium_jump_max_distance": 3,
+    "filtering_trajectories_sudden_jump_limit": 0,
+    "filtering_trajectories_medium_jump_limit": 7,
+
+    "filtering_trajectories_polygon_margin": 8,
+    "filtering_trajectories_alpha": 0.12
+}

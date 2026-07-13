@@ -1,0 +1,8 @@
+{
+    "iTH_TRAJECTORY_INDEX": 100,
+    "MODEL_TO_LOAD_FILE_NAME": "model.pth",
+    "csv_for_inference_file_path": "./output_split/test/filtered_Ceuta_csv_endingat_Algeciras_tinterval_0.75_test.csv",
+    "raw_inferencing": ["False", "Algeciras", 0.5, 2],
+    "SCALER_TO_LOAD": "./scaler.pkl",
+    "inference_file_to_save_path": "trajectory_animation.html"
+}

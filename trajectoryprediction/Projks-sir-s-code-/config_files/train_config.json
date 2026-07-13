@@ -1,0 +1,21 @@
+{
+    "input_embedding_size": 64,
+    "output_embedding_size": 64,
+    "feed_forward_size": 128,
+    "batch_size": 512,
+    "num_encoder_layers": 1,
+    "num_decoder_layers": 2,
+    "input_sequence_length": 30,
+    "output_sequence_length": 20,
+    "num_heads": 4,
+    "MODEL_TO_SAVE_FILE_NAME": "large_tryout.pth",
+    "EPOCHS": 200,
+    "RESUME_TRAINING": true,
+    "EARLY_STOPPING_PATIENCE": 20,
+    "VAL_SPLIT_RATIO": 0.15,
+    "TEST_SPLIT_RATIO": 0.10,
+    "SCALER_TO_SAVE": "scaler2.pkl",
+    "INITIAL_LR": 1e-5,
+    "REDUCE_LR_PATIENCE": 5,
+    "REDUCE_LR_FACTOR": 0.5
+}
